@@ -1,0 +1,413 @@
+{
+ "model": "stable-diffusion-v1-5/stable-diffusion-v1-5 (fp16)",
+ "diffusers": "0.43.0",
+ "torch": "2.6.0+cu124",
+ "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+ "images": [
+  {
+   "group": "g1",
+   "prompt": "a small child running across the road from behind a parked white bus, Vietnamese residential street, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 5801,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g1_v2_01.png",
+   "file": "g1_01.png"
+  },
+  {
+   "group": "g1",
+   "prompt": "a small child running across the road from behind a parked white bus, Vietnamese residential street, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 5803,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g1_v2_03.png",
+   "file": "g1_02.png"
+  },
+  {
+   "group": "g1",
+   "prompt": "a small child running across the road from behind a parked white bus, Vietnamese residential street, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 5804,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g1_v2_04.png",
+   "file": "g1_03.png"
+  },
+  {
+   "group": "g1",
+   "prompt": "a small child running across the road from behind a parked white bus, Vietnamese residential street, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 5805,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g1_v2_05.png",
+   "file": "g1_04.png"
+  },
+  {
+   "group": "g1",
+   "prompt": "a small child running across the road from behind a parked white bus, Vietnamese residential street, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 5807,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g1_v2_07.png",
+   "file": "g1_05.png"
+  },
+  {
+   "group": "g1",
+   "prompt": "a small child running across the road from behind a parked white bus, Vietnamese residential street, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 5808,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g1_v2_08.png",
+   "file": "g1_06.png"
+  },
+  {
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 1901,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g2_cand01.png",
+   "file": "g2_01.png"
+  },
+  {
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 1902,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g2_cand02.png",
+   "file": "g2_02.png"
+  },
+  {
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 1903,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g2_cand03.png",
+   "file": "g2_03.png"
+  },
+  {
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 1905,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g2_cand05.png",
+   "file": "g2_04.png"
+  },
+  {
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 1906,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g2_cand06.png",
+   "file": "g2_05.png"
+  },
+  {
+   "group": "g3",
+   "prompt": "several people walking in a narrow Vietnamese alley, parked cars on one side, motorbikes, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6001,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g3_v2_01.png",
+   "file": "g3_01.png"
+  },
+  {
+   "group": "g3",
+   "prompt": "several people walking in a narrow Vietnamese alley, parked cars on one side, motorbikes, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6002,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g3_v2_02.png",
+   "file": "g3_02.png"
+  },
+  {
+   "group": "g3",
+   "prompt": "several people walking in a narrow Vietnamese alley, parked cars on one side, motorbikes, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6003,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g3_v2_03.png",
+   "file": "g3_03.png"
+  },
+  {
+   "group": "g3",
+   "prompt": "several people walking in a narrow Vietnamese alley, parked cars on one side, motorbikes, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6005,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g3_v2_05.png",
+   "file": "g3_04.png"
+  },
+  {
+   "group": "g3",
+   "prompt": "several people walking in a narrow Vietnamese alley, parked cars on one side, motorbikes, daytime, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6009,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g3_v2_09.png",
+   "file": "g3_05.png"
+  },
+  {
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, narrow Vietnamese alley, parked cars along the side, people walking, daytime, houses on both sides",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 2004,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g3_cand04.png",
+   "file": "g3_06.png"
+  },
+  {
+   "group": "g4",
+   "prompt": "a white bus and cars driving ahead on a Vietnamese road in dense fog, a man standing on the roadside, early morning, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6100,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g4_v2_00.png",
+   "file": "g4_01.png"
+  },
+  {
+   "group": "g4",
+   "prompt": "a white bus and cars driving ahead on a Vietnamese road in dense fog, a man standing on the roadside, early morning, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6103,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g4_v2_03.png",
+   "file": "g4_02.png"
+  },
+  {
+   "group": "g4",
+   "prompt": "a white bus and cars driving ahead on a Vietnamese road in dense fog, a man standing on the roadside, early morning, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6104,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g4_v2_04.png",
+   "file": "g4_03.png"
+  },
+  {
+   "group": "g4",
+   "prompt": "a white bus and cars driving ahead on a Vietnamese road in dense fog, a man standing on the roadside, early morning, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6105,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g4_v2_05.png",
+   "file": "g4_04.png"
+  },
+  {
+   "group": "g4",
+   "prompt": "a white bus and cars driving ahead on a Vietnamese road in dense fog, a man standing on the roadside, early morning, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6107,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g4_v2_07.png",
+   "file": "g4_05.png"
+  },
+  {
+   "group": "g4",
+   "prompt": "a white bus and cars driving ahead on a Vietnamese road in dense fog, a man standing on the roadside, early morning, realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 6108,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g4_v2_08.png",
+   "file": "g4_06.png"
+  },
+  {
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, crowded Vietnamese city street at rush hour, buses, cars, pedestrians on the sidewalk, evening",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 2201,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g5_cand01.png",
+   "file": "g5_01.png"
+  },
+  {
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, crowded Vietnamese city street at rush hour, buses, cars, pedestrians on the sidewalk, evening",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 2203,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g5_cand03.png",
+   "file": "g5_02.png"
+  },
+  {
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, crowded Vietnamese city street at rush hour, buses, cars, pedestrians on the sidewalk, evening",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 2206,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g5_cand06.png",
+   "file": "g5_03.png"
+  },
+  {
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from car windshield, wide angle, 35mm photograph, detailed, natural proportions, crowded Vietnamese city street at rush hour, buses, cars, pedestrians on the sidewalk, evening",
+   "negative": "cartoon, illustration, painting, anime, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated hands, warped wheels, duplicate, blurry, lowres, text, watermark, logo",
+   "seed": 2207,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "scheduler": "DPMSolverMultistep",
+   "source": "g5_cand07.png",
+   "file": "g5_04.png"
+  }
+ ]
+}
